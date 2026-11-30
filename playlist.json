@@ -1,5 +1,5 @@
 {
-  "versao": 1796057049,
+  "versao": 1796057371,
   "tela_padrao": {
     "url": "media/tela-padrao.png",
     "tipo": "imagem"
@@ -36,17 +36,6 @@
       "fim": "2026-12-30T13:09:00-03:00",
       "duracao_segundos": 8,
       "ordem": 10,
-      "atualizado_em": "2026-11-30T13:09:00-03:00"
-    },
-    {
-      "id": "teste-video",
-      "titulo": "Vídeo de exemplo",
-      "tipo": "video",
-      "url": "media/exemplo.mp4",
-      "inicio": "2026-11-29T13:09:00-03:00",
-      "fim": "2026-12-30T13:09:00-03:00",
-      "duracao_segundos": null,
-      "ordem": 20,
       "atualizado_em": "2026-11-30T13:09:00-03:00"
     },
     {
