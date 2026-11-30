@@ -1,0 +1,53 @@
+{
+  "versao": 1796054976,
+  "tela_padrao": {
+    "url": "media/tela-padrao.png",
+    "tipo": "imagem"
+  },
+  "itens": [
+    {
+      "id": "teste-aniversario",
+      "titulo": "Aniversário - Fulano de Tal",
+      "tipo": "imagem",
+      "url": "media/aniversario.png",
+      "inicio": "2026-11-30T14:00:00-03:00",
+      "fim": "2026-11-30T14:10:00-03:00",
+      "duracao_segundos": 15,
+      "ordem": 5,
+      "atualizado_em": "2026-11-30T13:09:00-03:00"
+    },
+    {
+      "id": "teste-aviso-reuniao",
+      "titulo": "Aviso - reunião geral",
+      "tipo": "imagem",
+      "url": "media/aviso-reuniao.png",
+      "inicio": "2026-11-29T13:09:00-03:00",
+      "fim": "2026-12-30T13:09:00-03:00",
+      "duracao_segundos": 8,
+      "ordem": 10,
+      "atualizado_em": "2026-11-30T13:09:00-03:00"
+    },
+    {
+      "id": "teste-video",
+      "titulo": "Vídeo de exemplo",
+      "tipo": "video",
+      "url": "media/exemplo.mp4",
+      "inicio": "2026-11-29T13:09:00-03:00",
+      "fim": "2026-12-30T13:09:00-03:00",
+      "duracao_segundos": null,
+      "ordem": 20,
+      "atualizado_em": "2026-11-30T13:09:00-03:00"
+    },
+    {
+      "id": "teste-seguranca",
+      "titulo": "Segurança em primeiro lugar",
+      "tipo": "imagem",
+      "url": "media/seguranca.png",
+      "inicio": "2026-11-29T13:09:00-03:00",
+      "fim": "2026-12-30T13:09:00-03:00",
+      "duracao_segundos": 8,
+      "ordem": 30,
+      "atualizado_em": "2026-11-30T13:09:00-03:00"
+    }
+  ]
+}
