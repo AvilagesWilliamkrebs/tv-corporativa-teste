@@ -1,10 +1,21 @@
 {
-  "versao": 1796054976,
+  "versao": 1796057049,
   "tela_padrao": {
     "url": "media/tela-padrao.png",
     "tipo": "imagem"
   },
   "itens": [
+    {
+      "id": "teste-veio-do-github",
+      "titulo": "Teste - veio do GitHub",
+      "tipo": "imagem",
+      "url": "media/veio-do-github.png",
+      "inicio": "2026-11-30T00:00:00-03:00",
+      "fim": "2026-12-30T00:00:00-03:00",
+      "duracao_segundos": 10,
+      "ordem": 1,
+      "atualizado_em": "2026-11-30T13:45:00-03:00"
+    },
     {
       "id": "teste-aniversario",
       "titulo": "Aniversário - Fulano de Tal",
